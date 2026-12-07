@@ -24,6 +24,10 @@ Playwright · Testmo · Jira · Figma · Storyblok · Sanity
 
 A Playwright portfolio for a live WordPress site, with selected API, accessibility, artwork regression and performance checks, plus case studies documenting investigations and fixes.
 
+### [Snip Lab QA portfolio](https://github.com/cherylrowell-stack/snip-lab-qa)
+
+A Windows app QA portfolio with a risk-based regression matrix, a zoom-boundary defect case study, and a release smoke plan covering capture, editing, exports, and clean-account launch. The documentation clearly separates component checks that passed from package validation still to run.
+
 ### [bysightalone.blog](https://bysightalone.blog/)
 
 My art and writing website, which I use as a real-world project for developing and documenting QA coverage.
