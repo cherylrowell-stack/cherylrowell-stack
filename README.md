@@ -1,18 +1,19 @@
 # Heyho! I’m Cheryl Rowell 👋
 
-**Senior QA Tester and QA Lead | Web, CMS and WebGL | Accessibility | Playwright**
+**Senior QA Tester and QA Lead | Web, CMS, WebGL and Windows Desktop | Accessibility | Playwright**
 
-I’m a QA professional with experience across web, CMS and WebGL projects. I’ve led testing across multiple sites at once, built practical QA processes and reusable test suites, and created onboarding materials to help teams work consistently.
+I’m a QA professional with experience across web, CMS, WebGL, and Windows desktop software. I’ve led testing across multiple sites at once, built practical QA processes and reusable test suites, and created onboarding materials to help teams work consistently.
 
-I’m developing my Playwright automation skills through hands-on testing of my WordPress site and documenting what I learn along the way.
+I’m developing my Playwright automation skills through hands-on testing of my WordPress site and documenting what I learn along the way. My Snip Lab QA portfolio also covers desktop app regression and release validation.
 
 ## QA focus
 
-- Functional, regression and non-functional testing
-- Web, CMS, WebGL and cross-platform testing
-- Accessibility checks and keyboard interaction
-- Test planning, clear defect reports and evidence-based investigation
-- QA process, test libraries and team onboarding
+- Functional, regression, and non-functional testing
+- Web, CMS, WebGL, and Windows desktop application testing
+- Screenshot capture, image editing, annotation, and export workflows
+- Compatibility, accessibility, and keyboard interaction checks
+- Test planning, clear defect reports, and evidence-based investigation
+- QA processes, reusable test libraries, and team onboarding
 
 ## Tools
 
