@@ -1,15 +1,16 @@
 # Heyho! I’m Cheryl Rowell 👋
 
-**Senior QA Tester and QA Lead | Web, CMS, WebGL and Windows Desktop | Accessibility | Playwright**
+**Senior QA Tester and QA Lead | Web, CMS and WebGL | Accessibility | Developing Playwright**
 
-I’m a QA professional with experience across web, CMS, WebGL, and Windows desktop software. I’ve led testing across multiple sites at once, built practical QA processes and reusable test suites, and created onboarding materials to help teams work consistently.
+My professional QA experience spans web, CMS, and WebGL projects. I’ve led testing across multiple sites at once, built practical QA processes and reusable test suites, and created onboarding materials to help teams work consistently.
 
-I’m developing my Playwright automation skills through hands-on testing of my WordPress site and documenting what I learn along the way. My Snip Lab QA portfolio also covers desktop app regression and release validation.
+Alongside my professional QA work, I’m developing Playwright automation through hands-on testing of my WordPress site. My independent Snip Lab QA portfolio explores Windows desktop regression testing and release validation.
 
 ## QA focus
 
 - Functional, regression, and non-functional testing
-- Web, CMS, WebGL, and Windows desktop application testing
+- Professional experience across web, CMS, and WebGL projects
+- Independent Windows desktop app QA and release-check planning
 - Screenshot capture, image editing, annotation, and export workflows
 - Compatibility, accessibility, and keyboard interaction checks
 - Test planning, clear defect reports, and evidence-based investigation
@@ -23,11 +24,11 @@ Playwright · Testmo · Jira · Figma · Storyblok · Sanity
 
 ### [bysightalone QA portfolio](https://github.com/cherylrowell-stack/bysightalone-qa)
 
-A Playwright portfolio for a live WordPress site, with selected API, accessibility, artwork regression and performance checks, plus case studies documenting investigations and fixes.
+A self-directed Playwright portfolio for a live WordPress site, with selected API, accessibility, artwork regression, and performance checks, plus case studies documenting investigations and fixes.
 
 ### [Snip Lab QA portfolio](https://github.com/cherylrowell-stack/snip-lab-qa)
 
-A Windows app QA portfolio with a risk-based regression matrix, a zoom-boundary defect case study, and a release smoke plan covering capture, editing, exports, and clean-account launch. The documentation clearly separates component checks that passed from package validation still to run.
+An independent Windows app QA portfolio with a risk-based regression matrix, a zoom-boundary defect case study, and a release smoke plan covering capture, editing, exports, and clean-account launch. The documentation clearly separates component checks that passed from package validation still to run.
 
 ### [bysightalone.blog](https://bysightalone.blog/)
 
