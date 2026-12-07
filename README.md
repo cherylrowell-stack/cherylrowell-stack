@@ -1,20 +1,23 @@
 # Heyho! I’m Cheryl Rowell 👋
 
-**Senior QA Tester and QA Lead | Web, CMS and WebGL | Accessibility | Developing Playwright**
+**Senior QA Specialist and QA Lead | Games, Digital Products and Web | Multiplayer and Cross-Platform | Developing Playwright**
 
-My professional QA experience spans web, CMS, and WebGL projects. I’ve led testing across multiple sites at once, built practical QA processes and reusable test suites, and created onboarding materials to help teams work consistently.
+I’m a Senior QA Specialist with over 15 years of experience across games, digital products, multiplayer systems, and cross-platform testing environments. I’ve built QA processes from the ground up, led testing through fast-paced development and release cycles, and worked across multiple projects while balancing quality with delivery timelines.
+
+My experience includes destructive and exploratory testing, regression planning, release coordination, compliance, live product support, CMS validation, and WebGL testing. I’ve worked closely with developers, designers, production teams, and live operations throughout the development lifecycle, while mentoring testers, improving workflows, and helping teams scale their QA practices.
 
 Alongside my professional QA work, I’m developing Playwright automation through hands-on testing of my WordPress site. My independent Snip Lab QA portfolio explores Windows desktop regression testing and release validation.
 
 ## QA focus
 
-- Functional, regression, and non-functional testing
-- Professional experience across web, CMS, and WebGL projects
+- Destructive, exploratory, functional, regression, and non-functional testing
+- Games, multiplayer systems, digital products, web, CMS, WebGL, and cross-platform testing
+- Release coordination, compliance, and live product support
+- Building QA processes, improving workflows, mentoring, and onboarding testers
+- Working across development, design, production, and live operations
+- Agile/Scrum workflows, distributed teams, and managing multiple projects
+- Accessibility and keyboard interaction checks
 - Independent Windows desktop app QA and release-check planning
-- Screenshot capture, image editing, annotation, and export workflows
-- Compatibility, accessibility, and keyboard interaction checks
-- Test planning, clear defect reports, and evidence-based investigation
-- QA processes, reusable test libraries, and team onboarding
 
 ## Tools
 
