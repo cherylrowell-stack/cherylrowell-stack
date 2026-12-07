@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I’m Cheryl Rowell 👋
 
-<!--
-**cherylrowell-stack/cherylrowell-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior QA Tester and QA Lead | Web, CMS and WebGL | Accessibility | Playwright**
 
-Here are some ideas to get you started:
+I’m a QA professional with experience across web, CMS and WebGL projects. I’ve led testing across multiple sites at once, built practical QA processes and reusable test suites, and created onboarding materials to help teams work consistently.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m developing my Playwright automation skills through hands-on testing of my WordPress site and documenting what I learn along the way.
+
+## QA focus
+
+- Functional, regression and non-functional testing
+- Web, CMS, WebGL and cross-platform testing
+- Accessibility checks and keyboard interaction
+- Test planning, clear defect reports and evidence-based investigation
+- QA process, test libraries and team onboarding
+
+## Tools
+
+Playwright · Testmo · Jira · Figma · Storyblok · Sanity
+
+## Selected work
+
+### [bysightalone QA portfolio](https://github.com/cherylrowell-stack/bysightalone-qa)
+
+A Playwright portfolio for a live WordPress site, with selected API, accessibility, artwork regression and performance checks, plus case studies documenting investigations and fixes.
+
+### [bysightalone.blog](https://bysightalone.blog/)
+
+My art and writing website, which I use as a real-world project for developing and documenting QA coverage.
+
+## Find me
+
+[LinkedIn](https://linkedin.com/in/cheryl-anne-rowell/) · [Website](https://bysightalone.blog/)
